@@ -1,0 +1,20 @@
+[project]
+name = "freed-voice-agent"
+version = "0.1.0"
+description = "FREED voice agent powered by LiveKit + Gemini"
+requires-python = ">=3.11"
+dependencies = [
+    "livekit-agents[codecs]>=1.0.0",
+    "livekit-plugins-google>=1.0.0",
+    "livekit-plugins-silero>=1.0.0",
+    "livekit-plugins-openai>=1.0.0",
+    "livekit-plugins-deepgram>=1.0.0",
+    "livekit-plugins-elevenlabs>=1.0.0",
+    "python-dotenv>=1.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0",
+    "pytest-asyncio>=0.24",
+]
